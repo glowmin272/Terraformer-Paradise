@@ -1,0 +1,3 @@
+<mod displayName="Terraformer Paradise" unique="glowTP" description="This mod speeds up the process of getting terraforming tools by lowering the badge requirements for them and standardizing lower prices across all empires." installerSystemVersion="1.0.1.0" hasCustomInstaller="true" dllsBuild="2.5.20">
+    <prerequisite game="GalacticAdventures">Terraformer_Paradise.package</prerequisite>
+</mod>
